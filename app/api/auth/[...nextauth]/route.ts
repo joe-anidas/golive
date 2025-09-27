@@ -28,11 +28,6 @@ export const authOptions: NextAuthOptions = {
     },
   },
   secret: process.env.NEXTAUTH_SECRET || "your-fallback-secret-should-be-at-least-32-chars-long",
-  pages: {
-    signIn: '/auth/signin',
-    signOut: '/auth/signout',
-    error: '/auth/error',
-  },
 };
 
 const handler = NextAuth(authOptions);
