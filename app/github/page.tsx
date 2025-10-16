@@ -112,6 +112,44 @@ export default function GitHubPage() {
     });
   };
 
+  const testGitHubScopes = async () => {
+    if (!session?.accessToken) return;
+    
+    try {
+      // Test user endpoint
+      const userResponse = await fetch('https://api.github.com/user', {
+        headers: {
+          'Authorization': `Bearer ${session.accessToken}`,
+          'Accept': 'application/vnd.github.v3+json',
+        },
+      });
+      
+      // Test rate limit to see scopes
+      const rateLimitResponse = await fetch('https://api.github.com/rate_limit', {
+        headers: {
+          'Authorization': `Bearer ${session.accessToken}`,
+          'Accept': 'application/vnd.github.v3+json',
+        },
+      });
+      
+      console.log('User API Status:', userResponse.status);
+      console.log('Rate Limit API Status:', rateLimitResponse.status);
+      
+      if (userResponse.ok) {
+        const userData = await userResponse.json();
+        console.log('User Data:', userData);
+      }
+      
+      // Check response headers for scopes
+      const scopes = rateLimitResponse.headers.get('x-oauth-scopes');
+      console.log('OAuth Scopes:', scopes);
+      alert(`OAuth Scopes: ${scopes || 'None detected'}`);
+      
+    } catch (error) {
+      console.error('Error testing GitHub API:', error);
+    }
+  };
+
   const handleSignOut = async () => {
     // Clear all state before signing out
     setRepos([]);
@@ -131,7 +169,7 @@ export default function GitHubPage() {
       JavaScript: "bg-yellow-100 text-yellow-800",
       TypeScript: "bg-blue-100 text-blue-800",
       Python: "bg-green-100 text-green-800",
-      Solidity: "bg-purple-100 text-purple-800",
+      Vue: "bg-purple-100 text-purple-800",
       React: "bg-cyan-100 text-cyan-800",
       Java: "bg-orange-100 text-orange-800",
       "C++": "bg-red-100 text-red-800",
@@ -220,6 +258,14 @@ export default function GitHubPage() {
               </span>
             </div>
             <Button
+              onClick={testGitHubScopes}
+              variant="outline"
+              size="sm"
+              className="border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-[1px_1px_0px_0px_rgba(0,0,0,1)] hover:translate-x-0.5 hover:translate-y-0.5 transition-all"
+            >
+              Test Scopes
+            </Button>
+            <Button
               onClick={handleSignOut}
               variant="outline"
               size="sm"
@@ -244,6 +290,19 @@ export default function GitHubPage() {
                   <div className="animate-spin rounded-full h-5 w-5 border-2 border-black border-t-transparent"></div>
                 )}
               </div>
+              
+              {/* Debug Info */}
+              {repos.length > 0 && (
+                <div className="bg-blue-50 border-2 border-blue-300 p-4 mb-6 text-sm">
+                  <h3 className="font-bold text-blue-900 mb-2">Repository Stats</h3>
+                  <div className="grid grid-cols-2 gap-4 text-blue-800">
+                    <div>Total Repos: <span className="font-bold">{repos.length}</span></div>
+                    <div>Private Repos: <span className="font-bold">{repos.filter(repo => repo.private).length}</span></div>
+                    <div>Public Repos: <span className="font-bold">{repos.filter(repo => !repo.private).length}</span></div>
+                    <div>Access Token: <span className="font-bold">{session?.accessToken ? '✅ Present' : '❌ Missing'}</span></div>
+                  </div>
+                </div>
+              )}
 
               {loading ? (
                 <div className="text-center py-12">
@@ -255,9 +314,17 @@ export default function GitHubPage() {
                   <div className="text-4xl mb-4">📁</div>
                   <h3 className="text-lg font-bold text-gray-900 mb-2">No repositories found</h3>
                   <p className="text-gray-600 mb-4">You don't have any repositories yet.</p>
-                  <Button onClick={fetchRepos} className="bg-yellow-500 text-black hover:bg-yellow-400 border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-[1px_1px_0px_0px_rgba(0,0,0,1)] hover:translate-x-0.5 hover:translate-y-0.5 transition-all font-bold">
-                    Retry
-                  </Button>
+                  <div className="space-y-3">
+                    <Button onClick={fetchRepos} className="bg-yellow-500 text-black hover:bg-yellow-400 border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-[1px_1px_0px_0px_rgba(0,0,0,1)] hover:translate-x-0.5 hover:translate-y-0.5 transition-all font-bold">
+                      Retry Fetch Repositories
+                    </Button>
+                    <div className="text-sm text-gray-600">
+                      <p>If you don't see private repositories:</p>
+                      <p>1. Make sure you granted access to private repos during GitHub login</p>
+                      <p>2. Try signing out and signing back in</p>
+                      <p>3. Check that your GitHub OAuth app has the correct scopes</p>
+                    </div>
+                  </div>
                 </div>
               ) : (
                 <div className="grid gap-4">

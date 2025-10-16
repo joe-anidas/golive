@@ -16,7 +16,7 @@ export default function Home() {
               Go<span className="text-yellow-300">Live</span>
             </h1>
             <p className="text-2xl text-gray-200 mb-12 max-w-2xl mx-auto font-prompt drop-shadow-[0_2px_2px_rgba(0,0,0,0.5)]">
-              Deploy GitHub repositories to decentralized web using Fluence, Walrus, and ENS. Built for ETHGlobal New Delhi Hackathon.
+              Deploy GitHub repositories with a beautiful, modern interface. Built for ETHGlobal New Delhi Hackathon.
             </p>
             <div className="flex justify-center gap-6">
               <Button asChild className="bg-yellow-500 text-black hover:bg-yellow-400 text-lg px-8 py-6 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 transition-all">
@@ -30,16 +30,16 @@ export default function Home() {
         </section>
 
         <section className="w-full py-12 md:py-24 lg:py-32 bg-gray-100">
-          <div className="container px-4 md:px-6">
+          <div className="container px-4 md:px-6 max-w-7xl mx-auto">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-prompt">How GoLive Works</h2>
                 <p className="mx-auto max-w-[700px] text-gray-500 md:text-xl">
-                  Decentralized deployment pipeline from GitHub to live website in 5 simple steps
+                  Modern deployment pipeline from GitHub to live website in 5 simple steps
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-5 gap-6 mt-8">
+              <div className="grid grid-cols-1 md:grid-cols-5 gap-6 mt-8 w-full">
                 <div className="flex flex-col items-center space-y-2 border-4 border-black p-6 rounded-none bg-white shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
                   <div className="p-3 rounded-none bg-yellow-500 border-2 border-black">
                     <Code2 size={24} className="text-black" />
@@ -54,9 +54,9 @@ export default function Home() {
                   <div className="p-3 rounded-none bg-blue-500 border-2 border-black">
                     <Rocket size={24} className="text-white" />
                   </div>
-                  <h3 className="text-lg font-bold">Fluence Build</h3>
+                  <h3 className="text-lg font-bold">Auto Build</h3>
                   <p className="text-gray-500 text-center text-sm">
-                    Automated building using Fluence decentralized computing network
+                    Automated building using modern build tools and processes
                   </p>
                 </div>
 
@@ -64,9 +64,9 @@ export default function Home() {
                   <div className="p-3 rounded-none bg-green-500 border-2 border-black">
                     <Database size={24} className="text-white" />
                   </div>
-                  <h3 className="text-lg font-bold">Walrus Storage</h3>
+                  <h3 className="text-lg font-bold">Cloud Storage</h3>
                   <p className="text-gray-500 text-center text-sm">
-                    Store build files on Walrus decentralized storage network
+                    Store build files on reliable cloud storage infrastructure
                   </p>
                 </div>
 
@@ -74,9 +74,9 @@ export default function Home() {
                   <div className="p-3 rounded-none bg-purple-500 border-2 border-black">
                     <LinkIcon size={24} className="text-white" />
                   </div>
-                  <h3 className="text-lg font-bold">ENS Domain</h3>
+                  <h3 className="text-lg font-bold">Custom Domain</h3>
                   <p className="text-gray-500 text-center text-sm">
-                    Map to human-readable ENS domain for easy access
+                    Map to custom domain names for easy access
                   </p>
                 </div>
 
@@ -86,7 +86,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-lg font-bold">Live Website</h3>
                   <p className="text-gray-500 text-center text-sm">
-                    Access your decentralized website via ENS domain
+                    Access your deployed website via custom domain
                   </p>
                 </div>
               </div>
@@ -95,21 +95,21 @@ export default function Home() {
         </section>
 
         <section className="w-full py-12 md:py-24 lg:py-32 bg-white">
-          <div className="container px-4 md:px-6">
+          <div className="container px-4 md:px-6 max-w-7xl mx-auto">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-prompt">Why Choose GoLive?</h2>
                 <p className="mx-auto max-w-[700px] text-gray-500 md:text-xl">
-                  Built for ETHGlobal New Delhi with cutting-edge Web3 technologies
+                  Built for ETHGlobal New Delhi with modern technologies
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8 w-full">
                 <div className="flex flex-col items-center space-y-4 border-4 border-black p-8 rounded-none bg-yellow-50 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
                   <div className="text-4xl">🚀</div>
-                  <h3 className="text-xl font-bold">Decentralized Deployment</h3>
+                  <h3 className="text-xl font-bold">Fast Deployment</h3>
                   <p className="text-gray-600 text-center">
-                    Deploy to truly decentralized infrastructure with no single point of failure
+                    Deploy to modern cloud infrastructure with reliable uptime and performance
                   </p>
                 </div>
 
@@ -117,15 +117,15 @@ export default function Home() {
                   <div className="text-4xl">⚡</div>
                   <h3 className="text-xl font-bold">Automated Building</h3>
                   <p className="text-gray-600 text-center">
-                    Fluence network handles all build processes automatically and efficiently
+                    Modern build system handles all processes automatically and efficiently
                   </p>
                 </div>
 
                 <div className="flex flex-col items-center space-y-4 border-4 border-black p-8 rounded-none bg-green-50 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
                   <div className="text-4xl">🌐</div>
-                  <h3 className="text-xl font-bold">ENS Integration</h3>
+                  <h3 className="text-xl font-bold">Custom Domains</h3>
                   <p className="text-gray-600 text-center">
-                    Human-readable domains powered by Ethereum Name Service
+                    Human-readable domains with easy DNS configuration
                   </p>
                 </div>
               </div>
@@ -135,15 +135,15 @@ export default function Home() {
       </main>
 
       <footer className="w-full py-6 bg-black text-white">
-        <div className="container px-4 md:px-6">
+        <div className="container px-4 md:px-6 max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="flex items-center gap-2">
               <span className="text-xl font-bold text-yellow-500">GoLive</span>
-              <span className="text-sm text-gray-400">ETHGlobal New Delhi 2024</span>
+              <span className="text-sm text-gray-400">ETHGlobal New Delhi 2025</span>
             </div>
-            <p className="text-sm text-gray-400">© 2024 GoLive. Built for ETHGlobal New Delhi Hackathon.</p>
+            <p className="text-sm text-gray-400">© 2025 GoLive. Built for ETHGlobal New Delhi Hackathon.</p>
             <div className="flex items-center gap-4">
-              <span className="text-sm text-gray-400">Powered by Fluence • Walrus • ENS</span>
+              <span className="text-sm text-gray-400">Powered by Next.js • GitHub • Tailwind</span>
             </div>
           </div>
         </div>

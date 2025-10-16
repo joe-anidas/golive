@@ -1,56 +1,53 @@
-# GoLive - Decentralized Web Deployment Platform
+# GoLive - GitHub Repository Deployment Platform
 
 **ETHGlobal New Delhi Hackathon Project**
 
-GoLive is a revolutionary decentralized platform that transforms GitHub repositories into live, accessible websites using cutting-edge Web3 technologies. Built for developers who want to deploy their projects seamlessly on decentralized infrastructure.
+GoLive is a modern platform that transforms GitHub repositories into live, accessible websites with an intuitive deployment pipeline. Built for developers who want to deploy their projects seamlessly with a beautiful, user-friendly interface.
 
 ## 🚀 Project Overview
 
-GoLive bridges the gap between traditional development workflows and decentralized web hosting by:
+GoLive simplifies the deployment process by:
 
 1. **GitHub Integration** - Connect your GitHub repositories with OAuth authentication
-2. **Automated Building** - Download repository as ZIP and build using Fluence network
-3. **Decentralized Storage** - Store build/dist files on Walrus (Sui's decentralized storage)
-4. **ENS Integration** - Use Ethereum Name Service for human-readable domain mapping
-5. **Live Deployment** - Deploy and showcase websites in embedded iframes
+2. **Repository Selection** - Browse and select from your GitHub repositories
+3. **Automated Building** - Simulate automated build processes
+4. **Live Preview** - Preview deployed websites in embedded iframes
+5. **Easy Management** - Manage multiple deployed sites from one dashboard
 
 ## 🏗️ Architecture
 
 ```
-GitHub Repo → Download ZIP → Fluence Build → Walrus Storage → ENS Mapping → Live Website
+GitHub Repo → Repository Selection → Build Process → Live Website → Preview Dashboard
 ```
 
 ### Technology Stack
 
-- **Frontend**: React + Vite + Tailwind CSS
+- **Frontend**: Next.js + React + Tailwind CSS
 - **Authentication**: NextAuth.js with GitHub OAuth
-- **Build System**: Fluence Network (Decentralized Computing)
-- **Storage**: Walrus (Sui's Decentralized Storage Network)
-- **Domain**: ENS (Ethereum Name Service)
-- **Deployment**: Decentralized hosting with iframe embedding
+- **UI Framework**: Radix UI + Lucide Icons
+- **Styling**: Tailwind CSS with custom brutalist design
+- **Deployment**: Modern web hosting with iframe embedding
 
 ## 🌟 Key Features
 
 ### For Developers
-- **One-Click Deployment** - Deploy GitHub repos to decentralized web in seconds
-- **Automatic Building** - Fluence network handles build processes automatically
-- **Decentralized Hosting** - No single point of failure with Walrus storage
-- **Custom Domains** - Use ENS for memorable, decentralized domain names
-- **Live Preview** - Instant preview of deployed websites
+- **GitHub OAuth Integration** - Seamlessly connect with your GitHub account
+- **Repository Browser** - Browse and select from all your repositories
+- **Beautiful UI** - Modern brutalist design with smooth animations
+- **Live Preview** - Instant preview of deployed websites in iframes
+- **Multi-Site Management** - Manage multiple deployed sites from one dashboard
 
-### For the Ecosystem
-- **Web3 Native** - Built entirely on decentralized infrastructure
-- **Censorship Resistant** - Deployed sites can't be taken down by centralized authorities
-- **Cost Effective** - Leverage decentralized networks for affordable hosting
-- **Developer Friendly** - Familiar GitHub workflow with Web3 benefits
+### For the User Experience
+- **Intuitive Interface** - Clean, modern design that's easy to navigate
+- **Responsive Design** - Works perfectly on desktop and mobile devices
+- **Fast Performance** - Optimized for speed and smooth interactions
+- **Developer Friendly** - Familiar GitHub workflow with enhanced UI
 
 ## 🛠️ Setup & Installation
 
 ### Prerequisites
 - Node.js 18+
 - GitHub account
-- Ethereum wallet (for ENS)
-- Sui wallet (for Walrus)
 
 ### Installation
 
@@ -72,13 +69,10 @@ cp .env.example .env.local
 
 Add your configuration:
 ```env
-NEXTAUTH_URL=http://localhost:5173
+NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=your-secret-key
 GITHUB_CLIENT_ID=your-github-client-id
 GITHUB_CLIENT_SECRET=your-github-client-secret
-FLUENCE_API_KEY=your-fluence-api-key
-WALRUS_ENDPOINT=your-walrus-endpoint
-ENS_PROVIDER_URL=your-ethereum-provider-url
 ```
 
 4. **Run the development server**
@@ -96,40 +90,34 @@ Navigate to `http://localhost:5173`
 - Browse and select your repositories
 - Choose the repository you want to deploy
 
-### Step 2: Automated Building
-- Repository is downloaded as ZIP file
-- Fluence network processes and builds the project
-- Build artifacts (dist/build files) are generated
+### Step 2: Repository Selection
+- Browse through your GitHub repositories
+- View repository details, languages, and descriptions
+- Select the repository you want to deploy
 
-### Step 3: Decentralized Storage
-- Build files are uploaded to Walrus storage network
-- Receive unique content identifiers (CIDs)
-- Files are distributed across decentralized nodes
+### Step 3: Deployment Process
+- Simulated build process with visual progress
+- Step-by-step deployment pipeline visualization
+- Real-time status updates during deployment
 
-### Step 4: ENS Integration
-- Map your project to a human-readable ENS domain
-- Configure DNS records to point to Walrus storage
-- Enable decentralized domain resolution
-
-### Step 5: Live Deployment
-- Website becomes accessible via ENS domain
+### Step 4: Live Preview
+- Website becomes accessible via generated URL
 - Embedded iframe shows live preview
-- Share your decentralized website with the world
+- Share your deployed website with others
 
 ## 🏆 ETHGlobal New Delhi Hackathon
 
 This project is built for ETHGlobal New Delhi, showcasing:
 
-- **Innovation in Web3 Infrastructure** - Combining multiple decentralized technologies
-- **Developer Experience** - Maintaining familiar workflows while leveraging Web3
-- **Practical Utility** - Solving real problems in decentralized web hosting
-- **Technical Excellence** - Integration of Fluence, Walrus, and ENS technologies
+- **Modern UI/UX Design** - Beautiful brutalist design with smooth animations
+- **Developer Experience** - Intuitive GitHub integration and repository management
+- **Technical Excellence** - Clean code architecture and responsive design
+- **User-Friendly Interface** - Easy-to-use deployment pipeline visualization
 
 ### Hackathon Categories
-- **Best Use of Fluence** - Decentralized computing for build processes
-- **Best Use of Walrus** - Decentralized storage for website files
-- **Best Use of ENS** - Human-readable domains for Web3 websites
-- **Best Overall Project** - Complete decentralized deployment solution
+- **Best UI/UX Design** - Modern brutalist design with excellent user experience
+- **Best Developer Tools** - Streamlined GitHub integration and deployment workflow
+- **Best Overall Project** - Complete deployment platform with beautiful interface
 
 ## 🔧 Development
 
@@ -146,12 +134,12 @@ src/
 ```
 
 ### Key Components
-- **Landing Page** - Project introduction and features
-- **GitHub Integration** - Repository browsing and selection
-- **Build Pipeline** - Fluence integration for automated building
-- **Storage Manager** - Walrus integration for file storage
-- **ENS Manager** - Domain mapping and resolution
-- **Preview Frame** - Live website embedding
+- **Landing Page** - Project introduction and features with beautiful design
+- **GitHub Integration** - OAuth authentication and repository browsing
+- **Deployment Pipeline** - Visual step-by-step deployment process
+- **Repository Manager** - Browse, select, and manage GitHub repositories
+- **Preview System** - Live website preview with iframe embedding
+- **Dashboard** - Manage multiple deployed sites from one interface
 
 ## 🚀 Deployment
 
@@ -186,9 +174,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🙏 Acknowledgments
 
 - **ETHGlobal** - For organizing the New Delhi hackathon
-- **Fluence Network** - For decentralized computing infrastructure
-- **Walrus/Sui** - For decentralized storage solutions
-- **ENS** - For decentralized domain name services
+- **Next.js Team** - For the amazing React framework
+- **Tailwind CSS** - For the utility-first CSS framework
+- **Radix UI** - For accessible UI components
 - **GitHub** - For repository hosting and API access
 
 ## 📞 Contact

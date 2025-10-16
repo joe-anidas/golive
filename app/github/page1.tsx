@@ -31,11 +31,11 @@ const mockRepos = [
   },
   {
     id: 3,
-    name: "blockchain-voting",
-    full_name: "user/blockchain-voting",
-    description: "Decentralized voting system built on Ethereum with Solidity smart contracts",
+    name: "task-manager",
+    full_name: "user/task-manager",
+    description: "Modern task management application built with React and Node.js",
     private: true,
-    language: "Solidity",
+    language: "JavaScript",
     updated_at: "2024-01-10T09:15:00Z",
     stars: 67,
     forks: 12
@@ -105,7 +105,7 @@ export default function GitHubPage() {
       JavaScript: "bg-yellow-100 text-yellow-800",
       TypeScript: "bg-blue-100 text-blue-800",
       Python: "bg-green-100 text-green-800",
-      Solidity: "bg-purple-100 text-purple-800",
+      Vue: "bg-purple-100 text-purple-800",
       React: "bg-cyan-100 text-cyan-800"
     };
     return colors[language] || "bg-gray-100 text-gray-800";
